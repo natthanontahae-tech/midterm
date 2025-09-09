@@ -1,0 +1,30 @@
+div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+    border: 2px solid #ccc;
+    padding: 20px;
+    width: 500px;
+    border-radius: 8px;
+    background-color: lightcyan;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+body {
+    background-color: paleturquoise;
+}
